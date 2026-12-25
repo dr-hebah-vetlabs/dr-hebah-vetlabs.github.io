@@ -123,7 +123,7 @@ function head(){
  $('#sub').textContent=l?L(`لاب ${NOW}، Physiology VHC243. الحالات للتدريب.`,`Lab ${NOW}, Physiology VHC243. The cases are for practice.`):L('14 لاب، Physiology VHC243. جامعة جرش، الكلية التقنية، Veterinary Healthcare.','14 labs, Physiology VHC243. Jerash University, Technical College, Veterinary Healthcare.');
  $('#cl').textContent=L('العينة','Sample');$('#why').textContent=L('ليش بنعمل هالفحص؟','Why do this test?');$('#again').textContent=L('من الأول','Start over');$('#all').textContent=L('كل اللابات','All labs');$('aside h2').textContent=L('خطوات التجربة','Steps');$('#lang').textContent=L('English','العربية');$('#lang').lang=L('en','ar');
  for(const q of['#why','#again','#all'])$(q).hidden=!l;$('#cw').hidden=!l||!l.cases||l.cases.length<2;$('main').hidden=!l;$('#say').hidden=!l;$('#home').hidden=!!l;
- if(typeof vid=='function')vid();
+ if(typeof vid=='function')vid();if(typeof dl=='function')dl();
  if(l?.cases)$('#case').innerHTML=l.cases.map((c,i)=>`<option value="${i}">${T(c.n)}</option>`).join('');
 }
 function home(){$('#home').innerHTML=`<p>${L('اختار اللاب. كل واحد بيبلّش بشرح من الصفر، وبعدها بتعمل التجربة بإيدك خطوة خطوة، وبالآخر بتعبّي صفحة المانيوال وبتشوف الإجابة الصحيحة.','Choose a lab. Each one starts with an explanation from zero, then you do the experiment yourself step by step, and at the end you fill in the manual page and see the correct answer.')}</p><nav>${Object.keys(LABS).map(n=>`<a href="#lab${n}"><svg viewBox="0 0 120 84" aria-hidden="true">${LABS[n].ic}</svg><b>${L('لاب','Lab')} ${n}</b><span>${T(LABS[n].t)}</span></a>`).join('')}</nav>`}
