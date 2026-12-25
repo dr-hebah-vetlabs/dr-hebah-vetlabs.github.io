@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>مختبر الفسيولوجيا التفاعلي</title>
+<meta name="claude:search" content="Interactive virtual veterinary physiology laboratory with 14 labs, prepared by Dr. Hebah Abu Omar, in Arabic or English with a switch button. Each lab explains the test from zero, then the student does the experiment on a drawn bench with the pointer: safety, tubes, red cell count, PCV, indices, smear and stain, species, white cells, ECG, spirometry, blood gases, urine and case review. At the end the student fills in the manual page and can show the correct answers. Also: virtual lab, hemocytometer simulator.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div><h1>مختبر الفسيولوجيا التفاعلي</h1><p id="by">إعداد الدكتورة هبة أبو عمر</p><p id="sub"></p></div>
+<label id="cw"><span id="cl">العينة</span> <select id="case"></select></label><button id="lang" lang="en">English</button><button id="all">كل اللابات</button><button id="why">ليش بنعمل هالفحص؟</button><button id="again">من الأول</button></header>
+<section id="say" aria-live="polite" hidden><b></b><span></span></section>
+<main hidden><div><div id="stage"></div><div id="ctl"></div><div id="msg" role="status"></div></div>
+<aside><h2>خطوات التجربة</h2><ol id="steps"></ol></aside></main><section id="home"></section>
+<script src="engine.js"></script>
+<script src="labs1.js"></script><script src="lab3.js"></script><script src="labs2.js"></script><script src="labs3.js"></script><script src="labs4.js"></script><script src="why.js"></script>
+<script>{const h=window.claude?.hot;h?.snapshot?.(()=>{if(vlab.S)vlab.keep();return{en:document.documentElement.lang=='en'?1:0,k:vlab.all}});h?.ready?h.ready(boot):boot(h?.data)}</script></body></html>
